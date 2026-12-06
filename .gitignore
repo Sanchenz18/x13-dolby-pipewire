@@ -1,0 +1,13 @@
+# Local working data — never commit (driver & tuning data are Lenovo/Dolby
+# property; download them with scripts/install.sh instead)
+driver/
+upstream/
+staging/
+backup/
+evidence/
+.venv/
+.install-state
+*.exe
+*.irs
+*.log
+__pycache__/
